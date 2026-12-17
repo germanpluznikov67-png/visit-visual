@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "visitvisual",
+  "version": "${version}",
+  "name": "Visit Visual",
+  "description": "Glass-style rounded HUD visuals. Press Right Shift to open the menu.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.visitvisual.VisitVisualMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
